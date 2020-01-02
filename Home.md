@@ -19,7 +19,8 @@ You can run the code of DynAE on google Colaboratory plateform without installin
 ![The ACC and NMI of different clustering approaches. Each category is separated from the other ones by a
 double horizontal line. - indicates that the program ran out of memory. The best method in bold, second-best emphasized.](https://github.com/nairouz/DynAE/blob/master/images/table.png)
 
-![ACC and NMI values during training on MNIST.](https://github.com/nairouz/DynAE/blob/master/images/ACC_NMI_conflicted_data_MNIST.png)]
+![∆ FR values during training on MNIST](https://github.com/nairouz/DynAE/blob/master/images/FR_DynAE_mnist.png) 
+![∆ FD values during training on MNIST](https://github.com/nairouz/DynAE/blob/master/images/FD_DynAE_mnist.png) 
 
 # Citation
   
